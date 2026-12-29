@@ -34,13 +34,6 @@ msgid "Department"
 msgstr "Departamento"
 
 #. module: crm_claim_department
-#. odoo-python
-#: code:addons/crm_claim_department/hooks.py:0
-#: code:addons/crm_claim_department/migrations/16.0.1.1.0/post-migration.py:0
-msgid "Error processing claim: %(claim_name)s, for put department"
-msgstr ""
-
-#. module: crm_claim_department
 #: model:ir.model,name:crm_claim_department.model_res_users
 msgid "User"
 msgstr "Usuarios"
