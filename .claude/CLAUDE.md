@@ -96,8 +96,7 @@ comma-separated `addons` list.
 ## Git conventions
 
 - Work for one addon happens on a branch named `18.0-<addon>`, pushed to a personal
-  fork; PRs target `18.0` (the remote's default branch is `16.0`, so set the base
-  explicitly).
+  fork; PRs target `18.0`.
 - Commit subjects are `[TAG] <addon>: <summary>`, with `TAG` one of `ADD`, `IMP`, `FIX`,
   `MIG`, `REF`, and **no** `[18.0]` version prefix, even though older commits in the
   history use `[18.0][TAG]`. Use `ci` as the scope for workflow changes.
